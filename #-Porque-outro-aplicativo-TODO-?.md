@@ -1,1 +1,0 @@
-Porque nunca é suficiente aplicativos TODO no mundo!
